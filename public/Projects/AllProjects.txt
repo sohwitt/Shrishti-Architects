@@ -1,0 +1,143 @@
+C01
+Name: Anmol Jewellers
+Location: Bhilai (C.G)
+Status: Completed
+Tags: {"Jewellery Store", "Commercial", "3D", "Interior" }
+
+C02
+Name: Arihant Jewellers
+Location: Bhilai (C.G)Status: Completed
+Tags: {"Jewellery Store", "Commercial", "3D", "Interior" }
+
+C03
+Name: Bothra Jewellers
+Location: Bhilai (C.G)
+Status: Completed
+Tags: {"Jewellery Store", "Commercial", "3D", "Interior" }
+
+C04
+Name: Naveen Jewellers
+Location: Supela, Bhilai (C.G)Status: Completed
+Tags: {"Jewellery Store", "Commercial", "3D", "Interior" }
+
+C05
+Name: Paras Jewellers
+Location: Durg (C.G)
+Status: Completed
+Tags: {"Jewellery Store", "Commercial", "3D", "Interior" }
+
+C06
+Name: Prakash Jewellers
+Location: Supela, Bhilai (C.G)Status: Completed
+Tags: {"Jewellery Store", "Commercial", "3D", "Interior" }
+
+C07
+Name: Samba Jewellers
+Location: Bhilai (C.G)
+Status: Completed
+Tags: {"Jewellery Store", "Commercial", "3D", "Interior" }
+
+C08
+Name: Vardhman Jewellers
+Location: Korba (C.G)
+Status: Completed
+Tags: {"Jewellery Store", "Commercial", "3D", "Interior" }
+
+H01
+Name: AM Hospital
+Location: Bhilai (C.G)
+Status: Completed
+Tags: {"Hospital", "3D", "Interior" }
+
+H02
+Name: Amit Hotel
+Location: Bhilai (C.G)
+Status: Completed
+Tags: {"Hospitality", "3D", "Interior", "Hotel"}
+
+H03
+Name: Hotel Madhuban
+Location: Bhilai (C.G)
+Status: Completed
+Tags: {"Hospitality", "3D", "Interior", "Hotel"}
+
+H04
+Name: Hotel Madhuban
+Location: Bhilai (C.G)
+Status: Completed
+Tags: {"Hospitality", "3D", "Interior", "Hotel"}
+
+H05
+Name: Hotel Roman Park
+Location: Durg (C.G)
+Status: Completed
+Tags: {"Hospitality", "3D", "Interior", "Hotel"}
+
+H06
+Name: Hotel Sashi Silver Line
+Location: Bhilai (C.G)
+Status: Completed
+Tags: {"Hospitality", "3D", "Interior", "Hotel"}
+
+H07
+Name: Hotel ZP Grand
+Location: Bhilai (C.G)
+Status: Completed
+Tags: {"Hospitality", "3D", "Interior", "Hotel"}
+
+H08
+Name: Kamoda Vihar Resort
+Location: Ambikapur (C.G)
+Status: Completed
+Tags: {"Hospitality", "3D", "Interior", "Resort"}
+
+H09
+Name: Ranchi Roof-Top Restaurent
+Location: Bhilai (C.G)
+Status: Completed
+Tags: {"Hospitality", "3D", "Interior", "Restaurent"}
+
+R01
+Name: Apt One
+Location: Bhilai (C.G)
+Status: Completed
+Tags: {"Residential", "3D", "Interior", "Apartment"}
+
+R02
+Name: Apt Two
+Location: Bhilai (C.G)
+Status: Completed
+Tags: {"Residential", "3D", "Interior", "Apartment"}
+
+R03
+Name: Bunglow One
+Location: Bhilai (C.G)
+Status: Completed
+Tags: {"Residential", "3D", "Interior", "Bunglow"}
+
+R04
+Name: Bunglow Two
+Location: Durg (C.G)
+Status: Completed
+Tags: {"Residential", "3D", "Interior", "Bunglow"}
+
+R05
+Name: Bunglow Three
+Location: Bhilai (C.G)
+Status: Completed
+Tags: {"Residential", "3D", "Interior", "Bunglow"}
+
+R06
+Name: Bunglow Four
+Location: Bhilai (C.G)
+Status: Completed
+Tags: {"Residential", "3D", "Interior", "Bunglow"}
+
+R03
+Name: Bunglow Five
+Location: Durg (C.G)
+Status: Completed
+Tags: {"Residential", "3D", "Interior", "Bunglow"}
+
+
+

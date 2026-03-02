@@ -1,0 +1,70 @@
+[
+  {
+    "slug": "aurum-sky-residence",
+    "title": "Aurum Sky Residence",
+    "category": "Residential",
+    "client": "Private Client",
+    "location": "Mumbai, India",
+    "year": "2023",
+    "status": "Completed",
+    "featured": true,
+    "description": "A luxury high-rise apartment designed to maximize panoramic ocean views while maintaining absolute privacy. The interior palette balances cool stone textures with warm teak accents, creating a sanctuary of calm amidst the urban density.",
+    "coverImage": "https://picsum.photos/id/122/800/600",
+    "gallery": [
+      "https://picsum.photos/id/122/800/600",
+      "https://picsum.photos/id/123/800/600",
+      "https://picsum.photos/id/124/800/600"
+    ]
+  },
+  {
+    "slug": "meridian-corporate-hub",
+    "title": "Meridian Corporate Hub",
+    "category": "Commercial",
+    "client": "Apex Developers",
+    "location": "Bangalore, India",
+    "year": "2024",
+    "status": "Ongoing",
+    "featured": true,
+    "description": "A sustainable office complex integrating biophilic design principles to enhance employee well-being and productivity. The facade features a responsive shading system that reduces thermal gain without compromising natural light.",
+    "coverImage": "https://picsum.photos/id/188/800/600",
+    "gallery": [
+      "https://picsum.photos/id/188/800/600",
+      "https://picsum.photos/id/189/800/600",
+      "https://picsum.photos/id/190/800/600"
+    ]
+  },
+  {
+    "slug": "the-azure-resort",
+    "title": "The Azure Resort",
+    "category": "Hospitality",
+    "client": "Global Hotels Group",
+    "location": "Goa, India",
+    "year": "2022",
+    "status": "Completed",
+    "featured": false,
+    "description": "A boutique coastal resort designed to blur the boundaries between indoor luxury and the surrounding tropical landscape. Local materials like laterite stone and bamboo are reinterpreted in a contemporary architectural language.",
+    "coverImage": "https://picsum.photos/id/435/800/600",
+    "gallery": [
+      "https://picsum.photos/id/435/800/600",
+      "https://picsum.photos/id/436/800/600",
+      "https://picsum.photos/id/437/800/600"
+    ]
+  },
+  {
+    "slug": "veritas-mixed-use",
+    "title": "Veritas Mixed-Use",
+    "category": "Mixed-Use",
+    "client": "Institutional",
+    "location": "Pune, India",
+    "year": "2025",
+    "status": "Proposed",
+    "featured": true,
+    "description": "An ambitious urban regeneration project combining retail, residential, and cultural spaces into a cohesive community hub. The master plan emphasizes pedestrian connectivity and public green spaces.",
+    "coverImage": "https://picsum.photos/id/221/800/600",
+    "gallery": [
+      "https://picsum.photos/id/221/800/600",
+      "https://picsum.photos/id/222/800/600",
+      "https://picsum.photos/id/223/800/600"
+    ]
+  }
+]
